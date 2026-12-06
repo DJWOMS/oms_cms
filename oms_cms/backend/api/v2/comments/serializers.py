@@ -19,8 +19,8 @@ class OmsCommentSerializer(serializers.ModelSerializer):
     content_type = ContentTypeSerializer()
     class Meta:
         model = OmsComment
-        fields = ('id', 'object_pk', 'user', 'user_name', 'user_email',
-                  'user_url', 'comment', 'submit_date', 'ip_address', 'is_public',
+        fields = ('id', 'object_pk', 'user', 'user_name',
+                  'user_url', 'comment', 'submit_date', 'is_public',
                   'is_removed', 'update', 'published', 'lft', 'rght', 'tree_id',
                   'level', 'content_type', 'site', 'parent', 'children')
 

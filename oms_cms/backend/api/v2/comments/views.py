@@ -16,7 +16,7 @@ class OmsCommentListApi(generics.ListAPIView):
                        filters_rf.OrderingFilter]
     filter_fields = ('id', 'user', 'is_public', 'is_removed', 'published', 'tree_id',
                      'level', 'site', 'parent', 'children')
-    search_fields = ['user_name', 'user_email', 'comment']
+    search_fields = ['user_name', 'comment']
     ordering = ['id']
 
 
